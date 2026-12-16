@@ -5,8 +5,8 @@ import 'package:lecturemind/core/network/gemini_client.dart';
 void main() {
   group('Multi-turn Conversation Memory & Sliding Window', () {
     test('GroqClient validates API key format and fallback handling', () async {
-      final groq = GroqClient(apiKeyProvider: () => 'gsk_test1234567890abcdef1234567890');
-      final isValid = await groq.validateKey('gsk_test1234567890abcdef1234567890');
+      final groq = GroqClient(apiKeyProvider: () => 'gsk_test_dummy_key_not_real');
+      final isValid = await groq.validateKey('gsk_test_dummy_key_not_real');
       expect(isValid, isTrue);
     });
 
