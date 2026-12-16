@@ -182,8 +182,7 @@ Generated APKs will be located at `build/app/outputs/flutter-apk/`:
 ## 🏆 Lablab.ai AssemblyAI Hackathon Submission
 
 This project was built for the **AssemblyAI - Voice Agent Hackathon** on **Lablab.ai**:
-- **Slide Presentation Blueprint**: See [`PRESENTATION_10_SLIDES.md`](file:///c:/Users/hp/Downloads/Lecture%20Mind/PRESENTATION_10_SLIDES.md) for a complete 10-slide pitch ready for judges.
-- **Official Submission Guide**: See [`LABLAB_SUBMISSION_GUIDE.md`](file:///c:/Users/hp/Downloads/Lecture%20Mind/LABLAB_SUBMISSION_GUIDE.md) for full project descriptions, video presentation script, tech tags, and judging criteria alignment.
+- **Official Submission Guide**: See [`docs/LABLAB_SUBMISSION_GUIDE.md`](docs/LABLAB_SUBMISSION_GUIDE.md) for full project descriptions, video presentation script, tech tags, and judging criteria alignment.
 
 ---
 
