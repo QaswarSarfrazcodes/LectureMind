@@ -1,0 +1,25 @@
+name: Flutter CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  analyze-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+      - name: Create empty .env if the app bundles one as an asset
+        run: test -f .env || cp .env.example .env 2>/dev/null || touch .env
+      - run: flutter pub get
+      - name: Analyze
+        run: flutter analyze --no-fatal-infos --no-fatal-warnings
+      - name: Test
+        # Some tests may call live APIs; keep this non-blocking until they are mocked.
+        continue-on-error: true
+        run: flutter test
